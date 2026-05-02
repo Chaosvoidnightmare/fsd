@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>API Test</title>
+</head>
+
+<body>
+    <h1>Testing Django API</h1>
+    <div id="result"></div>
+    <script>
+        fetch('http://localhost:8000/api/parts/')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('result').innerHTML = `
+                    <h2>Success! Found ${data.parts.length} parts</h2>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            })
+            .catch(error => {
+                document.getElementById('result').innerHTML = `
+                    <h2 style="color: red;">Error: ${error.message}</h2>
+                    <p>Make sure Django server is running on http://localhost:8000</p>
+                `;
+            });
+    </script>
+</body>
+
+</html>

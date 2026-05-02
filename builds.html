@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Example Builds - PC Builders</title>
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+
+<body>
+    <div class="container" style="padding: 4rem 2rem;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h1>Example Builds</h1>
+            <p style="color: var(--text-muted);">Curated configurations for every budget and use case.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div id="filter-container"
+            style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;">
+            <!-- Filters will be injected here -->
+        </div>
+
+        <!-- Builds Grid -->
+        <div id="builds-container" class="grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+            <!-- Builds will be injected here -->
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Part Info - PC Builders</title>
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+
+<body>
+    <div class="container" style="padding: 4rem 2rem;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h1>PC Part Information</h1>
+            <p style="color: var(--text-muted);">Live pricing and availability from our database</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div id="category-filter"
+            style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;">
+            <!-- Category buttons will be injected here -->
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading" style="text-align: center; padding: 4rem;">
+            <p style="color: var(--text-muted);">Loading parts...</p>
+        </div>
+
+        <!-- Parts Grid -->
+        <div id="part-info-container" class="grid"
+            style="grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); display: none;">
+            <!-- Parts will be injected here -->
+        </div>
+
+        <!-- Error State -->
+        <div id="error" style="display: none; text-align: center; padding: 4rem;">
+            <p style="color: var(--accent-warning);">Failed to load parts. Please ensure the backend server is running.
+            </p>
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

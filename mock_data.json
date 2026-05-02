@@ -1,0 +1,358 @@
+{
+  "parts": [
+    {
+      "name": "AMD Ryzen 5 7600",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "price": 19999.00,
+      "availability": true,
+      "description": "6-core, 12-thread processor with excellent gaming performance",
+      "specifications": { "cores": 6, "threads": 12, "base_clock": "3.8 GHz", "boost_clock": "5.1 GHz" }
+    },
+    {
+      "name": "Intel Core i5-13600K",
+      "category": "CPU",
+      "manufacturer": "Intel",
+      "price": 28999.00,
+      "availability": true,
+      "description": "14-core (6P+8E) processor with great multi-threaded performance",
+      "specifications": { "cores": 14, "threads": 20, "base_clock": "3.5 GHz", "boost_clock": "5.1 GHz" }
+    },
+    {
+      "name": "NVIDIA RTX 4070",
+      "category": "GPU",
+      "manufacturer": "NVIDIA",
+      "price": 59999.00,
+      "availability": true,
+      "description": "Excellent 1440p gaming GPU with ray tracing support",
+      "specifications": { "vram": "12GB GDDR6X", "cuda_cores": 5888, "tdp": "200W" }
+    },
+    {
+      "name": "AMD Radeon RX 7800 XT",
+      "category": "GPU",
+      "manufacturer": "AMD",
+      "price": 54999.00,
+      "availability": true,
+      "description": "High-performance 1440p gaming with 16GB VRAM",
+      "specifications": { "vram": "16GB GDDR6", "stream_processors": 3840, "tdp": "263W" }
+    },
+    {
+      "name": "Corsair Vengeance DDR5 32GB",
+      "category": "RAM",
+      "manufacturer": "Corsair",
+      "price": 12999.00,
+      "availability": true,
+      "description": "High-speed DDR5 memory kit (2x16GB)",
+      "specifications": { "capacity": "32GB", "speed": "6000 MHz", "timings": "CL30" }
+    },
+    {
+      "name": "G.Skill Trident Z5 RGB 32GB",
+      "category": "RAM",
+      "manufacturer": "G.Skill",
+      "price": 14999.00,
+      "availability": true,
+      "description": "Premium RGB DDR5 memory with excellent performance",
+      "specifications": { "capacity": "32GB", "speed": "6400 MHz", "timings": "CL32" }
+    },
+    {
+      "name": "Samsung 980 PRO 1TB",
+      "category": "STORAGE",
+      "manufacturer": "Samsung",
+      "price": 8999.00,
+      "availability": true,
+      "description": "High-speed Gen4 NVMe SSD",
+      "specifications": { "capacity": "1TB", "interface": "PCIe 4.0", "read_speed": "7000 MB/s", "write_speed": "5000 MB/s" }
+    },
+    {
+      "name": "WD Black SN850X 2TB",
+      "category": "STORAGE",
+      "manufacturer": "Western Digital",
+      "price": 16999.00,
+      "availability": true,
+      "description": "Premium Gen4 NVMe SSD with excellent endurance",
+      "specifications": { "capacity": "2TB", "interface": "PCIe 4.0", "read_speed": "7300 MB/s", "write_speed": "6600 MB/s" }
+    },
+    {
+      "name": "MSI MAG B650 TOMAHAWK",
+      "category": "MOTHERBOARD",
+      "manufacturer": "MSI",
+      "price": 18999.00,
+      "availability": true,
+      "description": "Feature-rich AM5 motherboard for Ryzen 7000 series",
+      "specifications": { "socket": "AM5", "chipset": "B650", "ram_slots": 4, "max_ram": "128GB" }
+    },
+    {
+      "name": "ASUS ROG STRIX Z790-E",
+      "category": "MOTHERBOARD",
+      "manufacturer": "ASUS",
+      "price": 42999.00,
+      "availability": true,
+      "description": "Premium Intel Z790 motherboard with WiFi 6E",
+      "specifications": { "socket": "LGA1700", "chipset": "Z790", "ram_slots": 4, "max_ram": "192GB" }
+    },
+    {
+      "name": "Corsair RM850x",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "price": 11999.00,
+      "availability": true,
+      "description": "850W 80+ Gold fully modular power supply",
+      "specifications": { "wattage": "850W", "efficiency": "80+ Gold", "modular": "Fully Modular" }
+    },
+    {
+      "name": "Seasonic FOCUS GX-750",
+      "category": "PSU",
+      "manufacturer": "Seasonic",
+      "price": 9999.00,
+      "availability": true,
+      "description": "750W 80+ Gold fully modular PSU with 10-year warranty",
+      "specifications": { "wattage": "750W", "efficiency": "80+ Gold", "modular": "Fully Modular" }
+    },
+    {
+      "name": "Lian Li O11 Dynamic EVO",
+      "category": "CASE",
+      "manufacturer": "Lian Li",
+      "price": 14999.00,
+      "availability": true,
+      "description": "Premium mid-tower case with excellent airflow",
+      "specifications": { "form_factor": "Mid Tower", "max_gpu_length": "420mm", "radiator_support": "360mm" }
+    },
+    {
+      "name": "Fractal Design Torrent",
+      "category": "CASE",
+      "manufacturer": "Fractal Design",
+      "price": 17999.00,
+      "availability": true,
+      "description": "High-airflow case with dual 180mm front fans",
+      "specifications": { "form_factor": "Mid Tower", "max_gpu_length": "461mm", "radiator_support": "420mm" }
+    }
+  ],
+  "builds": [
+    {
+      "name": "Entry Level Office / Home",
+      "price": 35000,
+      "category": "Entry",
+      "description": "A great starter PC for schoolwork, browsing the internet, and watching movies. It's fast and reliable for everyday tasks.",
+      "specs": {
+        "cpu": "AMD Ryzen 5 5600G (Brain with Graphics)",
+        "gpu": "Integrated Graphics (Built-in)",
+        "ram": "16GB (Multitasking Space)",
+        "storage": "500GB SSD (Fast Storage)",
+        "psu": "450W Bronze (Power Supply)",
+        "case": "Basic Micro-ATX (Compact Case)"
+      }
+    },
+    {
+      "name": "Budget Gaming Console Killer",
+      "price": 65000,
+      "category": "Budget",
+      "description": "Better than a PlayStation or Xbox. Plays popular games like Fortnite, Valorant, and GTA V smoothly at 1080p resolution.",
+      "specs": {
+        "cpu": "Intel Core i3-12100F (Fast Quad-Core)",
+        "gpu": "AMD Radeon RX 6600 (Dedicated Graphics)",
+        "ram": "16GB (Enough for Gaming)",
+        "storage": "1TB SSD (Lots of Game Space)",
+        "psu": "550W Bronze (Reliable Power)",
+        "case": "Mid-Tower with Fans (Good Airflow)"
+      }
+    },
+    {
+      "name": "Mid-Range 1440p Gamer",
+      "price": 120000,
+      "category": "Mid-Range",
+      "description": "The sweet spot for serious gamers. Plays all modern games with high graphics settings and looks amazing.",
+      "specs": {
+        "cpu": "AMD Ryzen 5 7600 (Future Proof)",
+        "gpu": "NVIDIA RTX 4070 (High Performance)",
+        "ram": "32GB DDR5 (Super Fast Memory)",
+        "storage": "2TB SSD (Huge Library)",
+        "psu": "750W Gold (Efficient Power)",
+        "case": "Glass Side Panel Case (Showcase)"
+      }
+    },
+    {
+      "name": "High-End 4K Gaming",
+      "price": 210000,
+      "category": "High-End",
+      "description": "A beast of a machine. Plays games on big 4K TV screens or monitors with ultra-realistic graphics.",
+      "specs": {
+        "cpu": "Intel Core i7-13700K (Powerhouse)",
+        "gpu": "NVIDIA RTX 4080 (4K Ready)",
+        "ram": "32GB High-Speed DDR5",
+        "storage": "2TB Gen4 SSD (Instant Loading)",
+        "psu": "850W Gold (Plenty of Power)",
+        "case": "Premium Airflow Case"
+      }
+    },
+    {
+      "name": "Enthusiast Ultimate Workstation",
+      "price": 350000,
+      "category": "Enthusiast",
+      "description": "The best of the best. For professional video editing, 3D rendering, or just having the fastest PC money can buy.",
+      "specs": {
+        "cpu": "AMD Ryzen 9 7950X3D (Top Tier)",
+        "gpu": "NVIDIA RTX 4090 (The King of GPUs)",
+        "ram": "64GB DDR5 (Massive Memory)",
+        "storage": "4TB Gen5 SSD (Blink and Miss it)",
+        "psu": "1000W Platinum (Top Efficiency)",
+        "case": "Massive Showcase Tower"
+      }
+    },
+    {
+      "name": "Graphic Design & Video Editing",
+      "price": 150000,
+      "category": "AI / Workstation",
+      "description": "Optimized for Adobe Creative Cloud, DaVinci Resolve, and 3D modeling. Focuses on stability and color accuracy.",
+      "specs": {
+        "cpu": "Intel Core i7-13700K (Quick Sync Video)",
+        "gpu": "NVIDIA RTX 4070 Ti (CUDA Acceleration)",
+        "ram": "64GB DDR5 (Heavy Multitasking)",
+        "storage": "2TB Gen4 SSD (Fast Scratch Disk)",
+        "psu": "850W Gold (Stable Power)",
+        "case": "Professional Minimalist Case"
+      }
+    },
+    {
+      "name": "AI & Deep Learning Starter",
+      "price": 250000,
+      "category": "AI / Workstation",
+      "description": "Built for training models and running local LLMs. The high VRAM GPU is the key component here.",
+      "specs": {
+        "cpu": "AMD Ryzen 9 7900X (12 Cores)",
+        "gpu": "NVIDIA RTX 4090 24GB (Massive VRAM)",
+        "ram": "64GB DDR5 (Large Dataset Handling)",
+        "storage": "2TB Gen4 SSD (Fast Data Access)",
+        "psu": "1000W Gold (High Headroom)",
+        "case": "High Airflow Workstation Case"
+      }
+    },
+    {
+      "name": "Professional VFX & 3D Rendering",
+      "price": 450000,
+      "category": "AI / Workstation",
+      "description": "A render farm in a box. Designed for heavy simulations, 8K compositing, and complex 3D scenes.",
+      "specs": {
+        "cpu": "AMD Ryzen 9 7950X (16 Cores / 32 Threads)",
+        "gpu": "2x NVIDIA RTX 4090 (Dual GPU Rendering)",
+        "ram": "128GB DDR5 (Maximum Memory)",
+        "storage": "8TB NVMe Array (Massive Storage)",
+        "psu": "1600W Titanium (Extreme Power)",
+        "case": "Full-Tower Workstation Chassis"
+      }
+    }
+  ],
+  "guides": [
+    {
+      "identifier": "cpu",
+      "name": "CPU (The Brain)",
+      "icon": "🧠",
+      "description": "Think of the CPU as the brain of the computer. It does all the thinking and math. A smarter brain (better CPU) can solve problems faster.",
+      "tips": [
+        "More \"Cores\" is like having more workers solving problems at once.",
+        "Higher \"Clock Speed\" means the workers work faster.",
+        "Intel and AMD are the two main brands. Both are great."
+      ],
+      "recommendations": {
+        "budget": "Intel Core i3 or AMD Ryzen 5 (Good for basics)",
+        "mid": "Intel Core i5 or AMD Ryzen 5/7 (Great for gaming)",
+        "high": "Intel Core i7/i9 or AMD Ryzen 7/9 (Best for heavy work)"
+      }
+    },
+    {
+      "identifier": "gpu",
+      "name": "GPU (The Artist)",
+      "icon": "🎨",
+      "description": "The GPU is like an artist that draws every single frame you see on the screen. For gaming, this is the most important part because games are hard to draw!",
+      "tips": [
+        "This is where you should spend the most money for a gaming PC.",
+        "\"VRAM\" is the artist's canvas size. 8GB is the minimum today.",
+        "NVIDIA and AMD are the main brands here too."
+      ],
+      "recommendations": {
+        "budget": "AMD Radeon RX 6600 (Great 1080p gaming)",
+        "mid": "NVIDIA RTX 4070 (Excellent 1440p gaming)",
+        "high": "NVIDIA RTX 4080/4090 (Ultimate 4K gaming)"
+      }
+    },
+    {
+      "identifier": "motherboard",
+      "name": "Motherboard (The Skeleton)",
+      "icon": "🦴",
+      "description": "The motherboard connects everything together, like a skeleton and nervous system. It lets the Brain (CPU) talk to the Artist (GPU) and everything else.",
+      "tips": [
+        "Make sure it fits your CPU (Socket type).",
+        "Some have Wi-Fi built-in, which is very convenient.",
+        "Size matters: ATX is standard, Micro-ATX is smaller."
+      ],
+      "recommendations": {
+        "budget": "B-Series boards (Best value)",
+        "mid": "Z-Series or better B-Series (More features)",
+        "high": "High-end Z-Series or X-Series (Overclocking)"
+      }
+    },
+    {
+      "identifier": "ram",
+      "name": "RAM (The Workbench)",
+      "icon": "🪑",
+      "description": "RAM is like a workbench. When you work on a project, you put things on the bench. The bigger the bench (more RAM), the more things you can do at once without slowing down.",
+      "tips": [
+        "16GB is the sweet spot for most people.",
+        "Always use 2 sticks (e.g., 2x8GB) for better speed.",
+        "It clears itself when you turn off the PC."
+      ],
+      "recommendations": {
+        "budget": "16GB DDR4 (Standard)",
+        "mid": "32GB DDR5 (Faster & Future proof)",
+        "high": "64GB DDR5 (Overkill for most)"
+      }
+    },
+    {
+      "identifier": "storage",
+      "name": "Storage (The Filing Cabinet)",
+      "icon": "🗄️",
+      "description": "This is your long-term storage, like a filing cabinet. It keeps your photos, games, and Windows safe even when the PC is off.",
+      "tips": [
+        "SSD (Solid State Drive) is a MUST. It makes the PC feel instant.",
+        "HDD (Hard Drive) is old tech. Only use it for storing lots of photos/videos.",
+        "1TB is a good starting size."
+      ],
+      "recommendations": {
+        "budget": "1TB NVMe SSD",
+        "mid": "2TB NVMe SSD",
+        "high": "4TB Fast NVMe SSD"
+      }
+    },
+    {
+      "identifier": "psu",
+      "name": "Power Supply (The Heart)",
+      "icon": "❤️",
+      "description": "The PSU pumps electricity to all the parts, just like a heart pumps blood. A bad heart is dangerous!",
+      "tips": [
+        "NEVER buy a cheap, unbranded PSU. It can blow up!",
+        "Look for \"80+ Bronze\" or \"Gold\" stickers. They mean quality.",
+        "More Watts (W) means it can power stronger parts."
+      ],
+      "recommendations": {
+        "budget": "550W Bronze Rated",
+        "mid": "750W Gold Rated",
+        "high": "1000W Platinum Rated"
+      }
+    },
+    {
+      "identifier": "case",
+      "name": "Case (The House)",
+      "icon": "🏠",
+      "description": "The case is the house for your computer parts. It protects them and helps keep them cool with airflow.",
+      "tips": [
+        "Pick one you like the look of!",
+        "Mesh fronts are better for cooling than glass fronts.",
+        "Make sure it comes with fans included."
+      ],
+      "recommendations": {
+        "budget": "Simple case with mesh front",
+        "mid": "Case with glass side and RGB fans",
+        "high": "Dual-chamber showcase case"
+      }
+    }
+  ]
+}
